@@ -74,8 +74,11 @@ Created as a hands-on portfolio project demonstrating Microsoft Fabric, Power BI
 
 ## Mortgage 360 – Dashboard Showcase
 
-![Mortgage 360 Dashboard](05_PowerBI/Reports/Images/Mortgage360_Dashboard_Concept.png)
+### Dashboard Concept
 
-*Conceptual dashboard design for the Mortgage 360 analytics platform.*
+<img width="940" height="534" alt="image" src="https://github.com/user-attachments/assets/29dd5390-abbc-491a-ae37-02bfc8a16b3e" />
 
-[View Implemented Dashboard PDF](05_PowerBI/Reports/Mortgage%20360_Dashboard.pdf)
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/7f5de982-73e8-4e46-9ad2-d8423b69cf9a" />
+
+
+
