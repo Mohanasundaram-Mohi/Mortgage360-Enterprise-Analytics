@@ -1,0 +1,51 @@
+# Data files - do not upload datasets
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.jsonl
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials/
+local.settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Temporary and generated files
+Temp/
+temp/
+Output/
+output/
+Logs/
+logs/
+*.log
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# AI model files
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+
+# Node
+node_modules/
+
+# Jupyter
+.ipynb_checkpoints/
