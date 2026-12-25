@@ -71,3 +71,11 @@ This project uses sample and synthetic datasets for learning and demonstration. 
 ## Author
 
 Created as a hands-on portfolio project demonstrating Microsoft Fabric, Power BI, and enterprise data engineering capabilities.
+
+## Mortgage 360 – Dashboard Showcase
+
+![Mortgage 360 Dashboard](05_PowerBI/Reports/Images/Mortgage360_Dashboard_Concept.png)
+
+*Conceptual dashboard design for the Mortgage 360 analytics platform.*
+
+[View Implemented Dashboard PDF](05_PowerBI/Reports/Mortgage%20360_Dashboard.pdf)
